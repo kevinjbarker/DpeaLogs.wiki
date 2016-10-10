@@ -1,0 +1,1 @@
+We continued work on Console 2's UI and are now thinking of how to turn the chaotic pendulum into a game. 
