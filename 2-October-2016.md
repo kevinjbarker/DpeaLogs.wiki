@@ -1,0 +1,1 @@
+We fixed our bug of the stepper motor slowing down, but discovered a hardware design flaw. When the stepper motors disengage from the pendulums they hit the metal frame of the arcade and the rubber shaves off. This is not a problem we can solve with software and the pendulum has to be redesigned. 
