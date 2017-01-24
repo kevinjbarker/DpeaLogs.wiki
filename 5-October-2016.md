@@ -1,1 +1,0 @@
-Today we continued work on the UI for console 2. We are thinking about how to turn the chaotic pendulum into a game. We are thinking of maybe using sliders or speedometers to a.low a player to control how high the chaotic is raised and then allow them to drop the pendulum and see the result. 
