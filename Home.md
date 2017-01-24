@@ -1,3 +1,4 @@
 Welcome to the DpeaLogs wiki!
 ![](http://thechargeraccount.org/wp-content/uploads/2013/02/dpea_logo_transparent.png)
 **January**
+[January 23 2017](https://github.com/kevinjbarker/DpeaLogs/wiki/January-23-2017)
