@@ -1,1 +1,0 @@
-The slider UI for the chaotic pendulum is working but the hardware has failed. The rubber has shredded itself and will require a redesign. ![](http://imgur.com/a/ckiQx)
