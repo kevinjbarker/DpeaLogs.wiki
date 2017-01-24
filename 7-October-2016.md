@@ -1,1 +1,0 @@
-We started to implement our slider Idea for the chaotic pendulumn
