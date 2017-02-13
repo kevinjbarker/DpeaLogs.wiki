@@ -1,0 +1,1 @@
+Today we stopped our progress on our polar to cartesian conversion until our console is back and instead focused on helping Emma with her console. I finally added the code to Emma's console to turn the consoles lights on when the power is on as this has been an issue since the beginning of the year. After this me and Liam worked on the programming quiz assigned by mr Stewart.  
