@@ -1,0 +1,1 @@
+Today we continued to try and work on solutions for our consoles robotic arm, we did some preliminary math but ran into several problems, many of which seemed from our console still being in LA at solid works. 
