@@ -4,3 +4,7 @@ Welcome to the DpeaLogs wiki!
 
 [January 23 2017](https://github.com/kevinjbarker/DpeaLogs/wiki/January-23-2017)
 [January 24 2017](https://github.com/kevinjbarker/DpeaLogs/wiki/January-24-2017)
+
+**February**
+
+[February 6 2016](https://github.com/kevinjbarker/DpeaLogs/wiki/February-6-2017)
