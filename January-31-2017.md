@@ -3,6 +3,10 @@
 
 ![](https://github.com/kevinjbarker/DpeaLogs/blob/master/IMG_20170130_121310.jpg)
 
+Mr Shaer disassembling the arm.
+
+**Set Backs**: The arm was rather difficult to disassemble.
+
 
 
 
