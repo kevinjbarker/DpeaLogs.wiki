@@ -1,4 +1,4 @@
-D![](DpeaLogs/IMG_20170228_115550.jpg)epartment: Software / Programming
+Department: Software / Programming
 
 Project: Console 06 / Infinity Mirror
 
@@ -20,7 +20,7 @@ The first light sequence code we downloaded.
 
 The second light sequence code we downloaded, with a rainbow spectrum.
 
-![](DpeaLogs/IMG_20170228_120747.jpg)
+![](https://github.com/kevinjbarker/DpeaLogs/blob/master/IMG_20170228_120747.jpg)
 
 
 The third light sequence code we downloaded and decided to use, which has a variety of different functions including RGB colors, rainbow, and fading.
