@@ -160,3 +160,15 @@ Progress Today: Today I started work on a standalone project for Shaer. It is a 
 Challenges: This maze is not an exact copy of the other and has some annoying differences like where the homing sensors are placed
 
 Moving forward: Continue development of the maze
+
+Project: Console 06 / Maze
+
+Date: 13 February 2017
+
+Objective: Check out the NeoPixel light strip we just ordered.
+
+Progress Today: Today, Will, Liam and I attempted to use the NeoPixel light strip which we had just received. We are planning to use it in the Infinity Mirror, to be able to have a more interesting light display, which will complement the mirror itself. We downloaded some sample code online to test out the light strip, and we think it will improve the Mirror's demonstration a lot. Also, on Console 6, Will and I added a ziptie mechanism to slow down the ball before it reaches the sensor in Buoyancy, because before we've had a problem where the ball bounces back too far after hitting the piston before Ballchecking senses the ball, and therefore would think the ball isn't there. Now, we reduced the speed which reduces the bounceback.
+
+Challenges: It took a little while to configure the NeoPixel code we found with our specific version that we have.
+
+Moving forward: Next, we will install the
