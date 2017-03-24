@@ -16,7 +16,7 @@ Moving forward: Next, we will install the light strip in the Infinity Mirror.
 
 The first light sequence code we downloaded.
 
-![](DpeaLogs/IMG_20170228_115550.jpg)
+![](https://github.com/kevinjbarker/DpeaLogs/blob/master/IMG_20170228_115550.jpg)
 
 The second light sequence code we downloaded, with a rainbow spectrum.
 
@@ -25,6 +25,7 @@ The second light sequence code we downloaded, with a rainbow spectrum.
 
 The third light sequence code we downloaded and decided to use, which has a variety of different functions including RGB colors, rainbow, and fading.
 
+![](https://github.com/kevinjbarker/DpeaLogs/blob/master/IMG_20170228_084423.jpg)
 
 The ball moving down the track with the ziptie mechanism to slow it down.
 Department: Software / Programming
@@ -42,15 +43,19 @@ Challenges: We weren't sure how to disassemble the Infinity Mirror at first, but
 Moving forward: Next, we will fix some UI issues with Console 10.
 
 
+![](https://github.com/kevinjbarker/DpeaLogs/blob/master/IMG_20170301_113346.jpg)
 
 The Infinity Mirror on its side with the outer ring removed, but with the glass pane still on.
 
+![](https://github.com/kevinjbarker/DpeaLogs/blob/master/IMG_20170301_114213.jpg)
 
 The new NeoPixel light strip was now on, and we cleaned the mirror before reassembling.
 
+![](https://github.com/kevinjbarker/DpeaLogs/blob/master/IMG_20170301_121357.jpg)
 
 The Infinity Mirror set up with the NeoPixel.
 
+![](https://github.com/kevinjbarker/DpeaLogs/blob/master/IMG_20170301_122517.jpg)
 
 Department: Software / Programming
 
