@@ -17,6 +17,7 @@ Moving forward: Next, we will install the light strip in the Infinity Mirror.
 The first light sequence code we downloaded.
 
 ![](DpeaLogs/IMG_20170228_115550.jpg)
+
 The second light sequence code we downloaded, with a rainbow spectrum.
 
 ![](DpeaLogs/IMG_20170228_120747.jpg)
