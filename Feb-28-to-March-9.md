@@ -6,7 +6,7 @@ Date: 28 February 2017
 
 Objective: Check out the NeoPixel light strip we just ordered.
 
-Progress Today: Today, Will, Kevin and I attempted to use the NeoPixel light strip which we had just received. We are planning to use it in the Infinity Mirror, to be able to have a more interesting light display, which will complement the mirror itself. We downloaded some sample code online to test out the light strip, and we think it will improve the Mirror's demonstration a lot. Also, on Console 6, Will and I added a ziptie mechanism to slow down the ball before it reaches the sensor in Buoyancy, because before we've had a problem where the ball bounces back too far after hitting the piston before Ballchecking senses the ball, and therefore would think the ball isn't there. Now, we reduced the speed which reduces the bounceback.
+Progress Today: Today, Will, Liam and I attempted to use the NeoPixel light strip which we had just received. We are planning to use it in the Infinity Mirror, to be able to have a more interesting light display, which will complement the mirror itself. We downloaded some sample code online to test out the light strip, and we think it will improve the Mirror's demonstration a lot. Also, on Console 6, Will and I added a ziptie mechanism to slow down the ball before it reaches the sensor in Buoyancy, because before we've had a problem where the ball bounces back too far after hitting the piston before Ballchecking senses the ball, and therefore would think the ball isn't there. Now, we reduced the speed which reduces the bounceback.
 
 Challenges: It took a little while to configure the NeoPixel code we found with our specific version that we have.
 
@@ -36,7 +36,7 @@ Date: 1 March 2017
 
 Objective: Install the NeoPixel light strip into the Infinity Mirror.
 
-Progress Today: Today, Will, Kevin and I worked with Andriana to install the light strip into the Infinity Mirror. First, we had to unplug everything from the Arduino, and put the Infinity Mirror on its side for easier access. Then, we removed the front disk and the glass disk, so we could access the mirror itself, and the ring in which the old LED strip was attached. Then, after removing the old LED strip and measuring/cutting the length of the new one, we used double sided tape to attach the NeoPixel light strip to the ring around the mirror part. Finally, before reassembling everything, we made sure to clean off the mirror as best as we could while we had the chance. Then, we set it up again and showed others.
+Progress Today: Today, Will, Liam and I worked with Andriana to install the light strip into the Infinity Mirror. First, we had to unplug everything from the Arduino, and put the Infinity Mirror on its side for easier access. Then, we removed the front disk and the glass disk, so we could access the mirror itself, and the ring in which the old LED strip was attached. Then, after removing the old LED strip and measuring/cutting the length of the new one, we used double sided tape to attach the NeoPixel light strip to the ring around the mirror part. Finally, before reassembling everything, we made sure to clean off the mirror as best as we could while we had the chance. Then, we set it up again and showed others.
 
 Challenges: We weren't sure how to disassemble the Infinity Mirror at first, but Andriana (she designed it and built it) worked with us to take it apart safely.
 
@@ -79,7 +79,7 @@ Date: 3 March 2017
 
 Objective: Make a second type of demo for the Infinity Mirror.
 
-Progress Today: Today, Kevin and I talked to Mr. Tran and decided to make a new type of demo for the Infinity Mirror so we could have more than one. What we decided to use and create was a randomization demo. What it does is it cycles through 15 random positions using randomly created values for both Phi and Theta. We set it up so the demo can work alongside the light show in the NeoPixel for a very encapsulating display, which we showed to other students in mechatronics.
+Progress Today: Today, Liam and I talked to Mr. Tran and decided to make a new type of demo for the Infinity Mirror so we could have more than one. What we decided to use and create was a randomization demo. What it does is it cycles through 15 random positions using randomly created values for both Phi and Theta. We set it up so the demo can work alongside the light show in the NeoPixel for a very encapsulating display, which we showed to other students in mechatronics.
 
 Challenges: None today.
 
@@ -131,6 +131,7 @@ Challenges: None today.
 Moving forward: Next, we will do more work on Console 10's UI.
 
 
+![](https://github.com/kevinjbarker/DpeaLogs/blob/master/IMG_20170308_090125.jpg)
 
 The split tank.
 
@@ -149,3 +150,13 @@ Progress Today: Today, I also started making some changes to the whole structure
 Challenges: I've also started to make more specific UI changes on certain scenes, and because I didn't write any of the previous UI code, some of it is hard to analyze and change.
 
 Moving forward: Next, we will do more work on Console 10's UI.
+
+Date: 10 March 2017
+
+Objective: Work on Liams Maze.
+
+Progress Today: Today I started work on a standalone project for Shaer. It is a variation on the maze we worked on earlier in the year. The Idea of this game is instead of guiding a ball through a maze to get a ball into holes in a certain order. Right now only one hole is functioning so my task is to get the maze code running with some modifications for the new dimensions of this maze. 
+
+Challenges: This maze is not an exact copy of the other and has some annoying differences like where the homing sensors are placed
+
+Moving forward: Continue development of the maze
